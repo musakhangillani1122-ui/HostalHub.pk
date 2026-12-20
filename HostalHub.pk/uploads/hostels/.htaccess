@@ -1,0 +1,5 @@
+# Hostel photos are public pictures. Scripts are never allowed to run from this folder,
+# so a hacker cannot upload a .php file and run it.
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh)$">
+  Require all denied
+</FilesMatch>

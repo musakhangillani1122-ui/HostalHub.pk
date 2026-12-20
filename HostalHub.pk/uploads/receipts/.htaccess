@@ -1,0 +1,3 @@
+# Payment receipts are private. Nobody can open them by typing their address.
+# The admin sees them through admin/receipt.php, which checks the login first.
+Require all denied
